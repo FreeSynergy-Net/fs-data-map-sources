@@ -1,0 +1,15 @@
+# Data package: no code. The gates run in data mode (no Cargo.toml, scaffold.toml present).
+schema = 2
+
+[program]
+name = "map-sources"
+version = "0.0.1"
+starter_min = "0.0.26"
+skeleton = "0.1.0"
+capability = "map-sources"
+summary = { en = "Map and tile sources" }
+description = { en = "The kinds of repository that map and tile sources need (data only)." }
+categories = ["Utility"]
+
+[ci]
+release = "75d96558f59120bd64f752a2d91952bf788032cd"

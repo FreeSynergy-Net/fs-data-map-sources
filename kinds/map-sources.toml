@@ -1,0 +1,16 @@
+# The kind of repository that map and tile sources need (file form of fs-module-repositories). Our own signed package carries this file; the file holds no
+# provenance, the host decides it from the signature it checked. The entry is read only: nothing is ever written to a map source. `signature-required = false` is
+# what a foreign, unsigned source is, so only a kind that our signed package contributes may widen the trust this way.
+
+# Lists of tile and map sources (a tile server list). Which source a person switches on is a record of this kind plus its licence record (observance module);
+# a person with a self-hosted tile server uses the general entry only after accepting it (provenance Accepted).
+[[kind]]
+name = "map-source"
+address-types = ["internet-address"]
+schemes = ["https"]
+format = "map-source-list"
+tree = false
+refresh = "manual"
+writable = false
+local-server-allowed = false
+signature-required = false
